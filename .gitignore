@@ -1,0 +1,8 @@
+# Nada daqui pode ir para o site público.
+# Versões antigas do site e CVs de trabalho ficam só na máquina local.
+bkp/
+*.docx
+Igor_Tude_CV_ATS.*
+igortudeCV.html
+*.bak*
+*.old*
